@@ -1,0 +1,5 @@
+# PlatformIO
+.pio/
+.vscode/
+# osobní přihlašovací údaje k WiFi – nikdy neodesílat
+firmware/src/wifi_secrets.h
