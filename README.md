@@ -46,7 +46,7 @@ docs/         návod na stavbu, fotky
 ## Rychlý start
 
 ```
-git clone <adresa tohoto repozitáře>
+git clone https://github.com/Cdcomtom/tester.git
 cd firmware
 copy src\wifi_secrets.example.h src\wifi_secrets.h     (Linux/Mac: cp)
 pio run -e cyd2usb -t upload
